@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Egor Manchulyantsev — AI / LLM Engineer</title>
+  <meta name="description" content="Egor Manchulyantsev — AI / LLM Engineer in San Francisco. I build backend services powered by large language models. Open to junior backend & AI roles.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HERO (above the fold) ============ -->
+  <header class="hero">
+    <div class="hero-inner">
+
+      <div class="status-pill" role="status">
+        <span class="status-dot" aria-hidden="true"></span>
+        Open to work · San Francisco
+      </div>
+
+      <div class="hero-id">
+        <div class="photo-frame">
+          <span class="photo-fallback" aria-hidden="true">EM</span>
+          <img src="me.jpg" alt="Egor Manchulyantsev"
+               onerror="if(!this.dataset.t){this.dataset.t=1;this.src='me.png';}else{this.remove();}">
+        </div>
+        <p class="hero-name">Egor Manchulyantsev</p>
+      </div>
+
+      <h1 class="hero-headline">
+        AI&nbsp;/&nbsp;LLM Engineer<span class="accent">.</span>
+        <span class="hero-sub">I build backend services powered by large language models.</span>
+      </h1>
+
+      <p class="hero-open">Open to work — junior / entry-level backend &amp; AI engineering roles (also open to internships). San&nbsp;Francisco.</p>
+
+      <nav class="cta-row" aria-label="Contact">
+        <a class="btn btn-primary" href="mailto:manchulyantsev.e@gmail.com">✉&#xFE0E;&nbsp; Email me</a>
+        <a class="btn" href="resume.pdf" download>↓&nbsp; Résumé (PDF)</a>
+        <a class="btn" href="https://github.com/Fluxxion88" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/egor-manchulyantsev" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ INTRO ============ -->
+    <section class="section intro" aria-label="About">
+      <p>
+        Self-taught backend &amp; AI engineer based in San Francisco. Recently finished school and
+        moved to the U.S.; over the past year I've co-founded early-stage ventures and shipped
+        production AI agents. Now looking for my first full-time engineering role.
+        <strong>Authorized to work in the U.S. (Green&nbsp;Card).</strong>
+      </p>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section" id="projects">
+      <h2><span class="h2-index">01</span> Projects</h2>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Job Board Aggregator</h3>
+          <span class="badge badge-wip">In progress</span>
+        </div>
+        <ul class="tech-tags" aria-label="Tech stack">
+          <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li>
+        </ul>
+        <ul class="card-points">
+          <li>REST API built with FastAPI on a PostgreSQL database (SQLAlchemy ORM), serving <strong>real</strong> job postings — not mock data.</li>
+          <li>Ingestion pipeline pulls live listings from the Hacker News (Algolia) API into the database, deduplicated by URL.</li>
+          <li><em>In progress:</em> JWT auth, an LLM-powered job-fit analysis endpoint, and deployment.</li>
+        </ul>
+        <p class="card-link muted">Repo coming soon</p>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Habit-Tracker Telegram Bot</h3>
+          <span class="badge badge-live">Running 24/7</span>
+        </div>
+        <ul class="tech-tags" aria-label="Tech stack">
+          <li>Python</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Docker</li><li>CI/CD</li>
+        </ul>
+        <ul class="card-points">
+          <li>Backend service with a layered architecture (handlers / repository / data layer) and dependency injection; the data layer is unit-tested in isolation.</li>
+          <li>PostgreSQL schema (users / habits / completions) with PK/FK design via SQLAlchemy ORM; 7 pytest tests using in-memory SQLite.</li>
+          <li>Containerized with Docker, deployed to Railway (managed PostgreSQL), running 24/7; GitHub Actions CI runs the tests on every push.</li>
+        </ul>
+        <a class="card-link" href="https://github.com/Fluxxion88/telegram-bot-dailyk" target="_blank" rel="noopener">View on GitHub →</a>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>CLI Task Tracker</h3>
+        </div>
+        <ul class="tech-tags" aria-label="Tech stack">
+          <li>Python (hand-coded)</li>
+        </ul>
+        <ul class="card-points">
+          <li>Command-line task manager: category sorting, per-task stopwatch / time tracking, completion status, full CRUD, JSON persistence between sessions.</li>
+          <li>Refactored from a single script into separate modules.</li>
+        </ul>
+        <a class="card-link" href="https://github.com/Fluxxion88/task-list" target="_blank" rel="noopener">View on GitHub →</a>
+      </article>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <h2><span class="h2-index">02</span> Experience</h2>
+
+      <div class="xp">
+        <p class="xp-when">Mar 2026 – present</p>
+        <h3>Co-Founder &amp; Founding Engineer · Dynamic Resonance</h3>
+        <p>Building and maintaining a production multi-agent system that automates customs HS-code classification; landed a paying design partner with early recurring revenue.</p>
+      </div>
+
+      <div class="xp">
+        <p class="xp-when">Nov 2025 – Mar 2026</p>
+        <h3>Co-Founder &amp; Founding Engineer · AgentGuard</h3>
+        <p>Built an underwriting-agent prototype for AI-agent insurance; ran ~30 customer interviews and pivoted the team.</p>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <h2><span class="h2-index">03</span> Skills</h2>
+
+      <div class="skill-group">
+        <h3 class="skill-label">Backend</h3>
+        <ul class="tech-tags">
+          <li>Python</li><li>FastAPI</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>Docker</li>
+          <li>GitHub Actions CI/CD</li><li>Git</li><li>REST APIs</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-label">AI / LLM</h3>
+        <ul class="tech-tags">
+          <li>Claude Code</li><li>Multi-agent system design</li><li>Agent orchestration</li><li>Prompt engineering</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-label">Currently learning</h3>
+        <ul class="tech-tags tags-learning">
+          <li>JWT auth</li><li>async/await</li><li>LLM API integration</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-label">CS</h3>
+        <ul class="tech-tags">
+          <li>Data Structures &amp; Algorithms — 53/75 Blind 75 solved</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <h2><span class="h2-index">04</span> Say hi</h2>
+      <nav class="cta-row" aria-label="Contact links">
+        <a class="btn btn-primary" href="mailto:manchulyantsev.e@gmail.com">✉&#xFE0E;&nbsp; manchulyantsev.e@gmail.com</a>
+        <a class="btn" href="resume.pdf" download>↓&nbsp; Résumé (PDF)</a>
+        <a class="btn" href="https://github.com/Fluxxion88" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/egor-manchulyantsev" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p class="footer-note">Scan-and-hire welcome 👋 — say hi at the hackathon.</p>
+    <p class="footer-meta">Egor Manchulyantsev · San Francisco · plain HTML + CSS, no framework</p>
+  </footer>
+
+</body>
+</html>
